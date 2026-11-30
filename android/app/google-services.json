@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "567388864959",
+    "project_id": "ecom-74c33",
+    "storage_bucket": "ecom-74c33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567388864959:android:e151fee62056cae9bc210a",
+        "android_client_info": {
+          "package_name": "com.example.drawer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGGVonDWb5R52uL9RxLgjDWK_uj0xmdAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
