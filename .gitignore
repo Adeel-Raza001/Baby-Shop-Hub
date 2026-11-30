@@ -47,3 +47,5 @@ build/
 .dart_tool/
 .idea/
 *.iml
+
+flutter/
